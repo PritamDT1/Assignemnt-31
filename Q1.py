@@ -14,3 +14,4 @@ chat_model = ChatHuggingFace(llm = llm)
 responce = chat_model.invoke("introduce yourself")
 
 print(responce.content)
+
